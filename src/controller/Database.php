@@ -13,6 +13,7 @@ class Database {
         $dbname = "mp0487_findurmusic";
         $db_port = 3306;
 
+        
         try {
             $dsn = "mysql:host=$servername;dbname=$dbname;port=$db_port";
             $this->conn = new PDO($dsn, $username, $password);
